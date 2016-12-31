@@ -25,12 +25,11 @@ pip install psutil-4.4.2-cp27-cp27m-win32.whl
 
 5. **extracted some deps from library.zip** included in Lucas Chess binaries
 
-    `chardet\
+    `chardet\`
 
-chess\
+    `chess\`
 
-pyaudio.pyo
-`
+    `pyaudio.pyo`
 
     and copied to a folder `lucaschess_deps\`
 
@@ -38,11 +37,9 @@ pyaudio.pyo
 
 6. extracted some missing files from github sources
 
-    `
-PantallaDatabase.pyo
+    `PantallaDatabase.pyo`
 
-PantallaManualSave.pyo
-`
+    `PantallaManualSave.pyo`
 
     to `Code\Qt` sources folder
 
