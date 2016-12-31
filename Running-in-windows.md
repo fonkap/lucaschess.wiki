@@ -17,6 +17,7 @@ To be able to run in windows I did the following steps:
 
     `
 pip install PyQt4-4.11.4-cp27-none-win32.whl
+
 pip install psutil-4.4.2-cp27-cp27m-win32.whl
 `
 
@@ -24,9 +25,10 @@ pip install psutil-4.4.2-cp27-cp27m-win32.whl
 
 5. **extracted some deps from library.zip** included in Lucas Chess binaries
 
-    `
-chardet\
+    `chardet\
+
 chess\
+
 pyaudio.pyo
 `
 
@@ -38,8 +40,10 @@ pyaudio.pyo
 
     `
 PantallaDatabase.pyo
+
 PantallaManualSave.pyo
 `
+
     to `Code\Qt` sources folder
 
 7. added `lucaschess_deps\` to `PYTHONPATH` env variable
