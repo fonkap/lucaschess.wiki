@@ -21,23 +21,32 @@ pip install psutil-4.4.2-cp27-cp27m-win32.whl
 4 - downloaded Lucas Chess windows binary distribution
 
 5 - extracted some deps from library.zip included in Lucas Chess binaries
+
 chardet\
+
 chess\
+
 pyaudio.pyo
+
 
 and copied to a folder lucaschess_deps\
 
 (It may be possible to install dependencies with pip also...)
 
 6 - extracted some missing files from github sources
+
 PantallaDatabase.pyo
+
 PantallaManualSave.pyo
+
 to Code\Qt sources folder
 
 7 - added lucaschess_deps\ to PYTHONPATH env variable
+
 `set PYTHONPATH=..\lucaschess_deps\`
 
 8 - ran with python (don't forget -O option)
+
 `python -O Lucas.py`
 
 .... and it worked!
