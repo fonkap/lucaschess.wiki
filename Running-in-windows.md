@@ -16,6 +16,7 @@ To be able to run in windows I did the following steps:
     Installation from wheels is easy with pip:
 
     `pip install PyQt4-4.11.4-cp27-none-win32.whl
+
     pip install psutil-4.4.2-cp27-cp27m-win32.whl`
 
 4. downloaded Lucas Chess windows **binary distribution**
