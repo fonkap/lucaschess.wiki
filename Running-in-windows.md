@@ -33,19 +33,12 @@ To be able to run in windows I did the following steps:
 
     (It may be possible to install dependencies with pip also...)
 
-6. extracted some missing files from github sources
 
-    `PantallaDatabase.pyo`
-
-    `PantallaManualSave.pyo`
-
-    to `Code\Qt` sources folder
-
-7. added `lucaschess_deps\` to `PYTHONPATH` env variable
+6. added `lucaschess_deps\` to `PYTHONPATH` env variable
 
     `set PYTHONPATH=..\lucaschess_deps\`
 
-8. ran with python (don't forget -O option)
+7. ran with python (don't forget -O option)
 
     `python -O Lucas.py`
 
